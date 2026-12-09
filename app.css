@@ -418,3 +418,5 @@ h2.form-title-en { font-size: 15px; }
 /* بحث سريع في الملاحظات */
 .search { width: 100%; box-sizing: border-box; padding: 11px 13px; border: 1px solid var(--line, #E3E1DE); border-radius: 10px; background: #fff; font: inherit; font-size: 15px; margin: 6px 0 10px; }
 .search:focus { outline: 2px solid #C2282A33; border-color: #C2282A; }
+.pick { width: 100%; box-sizing: border-box; padding: 11px 13px; border: 1px solid var(--line, #E3E1DE); border-radius: 10px; background: #fff; font: inherit; font-size: 15px; margin: 0 0 10px; }
+.pick:focus { outline: 2px solid #C2282A33; border-color: #C2282A; }
