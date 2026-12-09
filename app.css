@@ -455,8 +455,10 @@ h2.form-title-en { font-size: 15px; }
   font-weight: 800; letter-spacing: .05em; padding: 6px 8px; text-transform: uppercase; }
 .gp-hair { height: 2px; background: #141414; flex: none; }
 .gp-rows { flex: 1; min-height: 0; display: flex; flex-direction: column; overflow: hidden; }
-.gp-row { display: flex; flex: 1; min-height: 0; border-bottom: 1px solid #E2E2E4; }
-.gp-row:last-child { border-bottom: 0; }
+.gp-row { display: flex; flex: 1; min-height: 0; }
+.gp-main { border-bottom: 1px solid #E2E2E4; }
+.gp-row:last-child .gp-main { border-bottom: 0; }
+.gp-row:last-child .gp-num { border-bottom: 0; }
 .gp-photo { width: 104px; flex: none; background: #F3F3F4; overflow: hidden; position: relative; }
 .gp-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .gp-photo.empty { background: #FAFAFA; border-right: 1px dashed #D8D8DC; display: flex; align-items: center; justify-content: center; }
@@ -470,8 +472,11 @@ h2.form-title-en { font-size: 15px; }
 .gp-points { margin: 0; padding: 4px 12px 6px; list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 1px 16px; line-height: 1.45; flex: 1; align-content: center; }
 .gp-points li { position: relative; padding-right: 11px; }
 .gp-points li::before { content: ''; position: absolute; right: 0; top: .52em; width: 4px; height: 4px; background: #C2282A; }
-.gp-num { width: 54px; flex: none; background: #141414; border-left: 2px solid #C2282A; border-right: 2px solid #C2282A; display: flex; align-items: center; justify-content: center; }
-.gp-num span { color: #fff; font-size: 38px; font-weight: 900; line-height: 1; }
+.gp-num { width: 54px; flex: none; background: #141414; border-left: 2px solid #C2282A; border-right: 2px solid #C2282A; border-bottom: 1px solid #E2E2E4; position: relative; }
+.gp-num span { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-size: 40px; font-weight: 900; line-height: 1; }
+/* الرقم مفرّغ: حرف أبيض وتحته نفس الرقم بلون المربع، فالوسط بيتشال ويبقى إطار */
+.gp-num .o { color: #fff; }
+.gp-num .i { color: #141414; transform: scale(.78); }
 .gp-msg { flex: none; background: #C2282A; color: #fff; display: flex; align-items: center; gap: 12px; padding: 8px 20px; }
 .gp-msg p { flex: 1; margin: 0; text-align: center; font-weight: 800; font-size: 15px; line-height: 1.35; }
 .gp-tri { flex: none; width: 28px; height: 25px; background: #fff; color: #C2282A; font-weight: 900; font-size: 15px;
