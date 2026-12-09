@@ -28,20 +28,11 @@ unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+
     --r-btn: 12px;
     --sh-card: 0 1px 2px rgba(15, 15, 20, .04), 0 12px 28px -22px rgba(15, 15, 20, .45);
     --sh-pop: 0 8px 30px -12px rgba(15, 15, 20, .35);
-    color-scheme: light;   /* عناصر النظام (select/date) تفضل فاتحة حتى لو الموبايل في الوضع الليلي */
 }
 
 * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
 html, body, #root { margin: 0; min-height: 100%; }
-html { -webkit-text-size-adjust: 100%; background: var(--ink); }
-/* سحب لتحت ميعملش refresh ويضيّع كتابة، والسحب الزايد ميتنقلش للصفحة */
-html, body { overscroll-behavior-y: contain; }
-button, a, input, select, textarea, label { touch-action: manipulation; }
-/* شريط الحالة في الآيفون (standalone) بنفس لون الهيدر بدل ما يبان فراغ فاتح فوقه */
-body::before {
-    content: ''; position: fixed; inset-inline: 0; top: 0; height: env(safe-area-inset-top, 0px);
-    background: var(--ink); z-index: 41; pointer-events: none;
-}
+html { -webkit-text-size-adjust: 100%; }
 body {
     background: var(--page);
     color: var(--ink);
@@ -49,8 +40,6 @@ body {
     font-size: 14px;
     padding-top: env(safe-area-inset-top, 0px);
     padding-bottom: env(safe-area-inset-bottom, 0px);
-    min-height: 100vh;
-    min-height: 100dvh;
     -webkit-font-smoothing: antialiased;
     text-rendering: optimizeLegibility;
 }
@@ -79,7 +68,7 @@ body {
 .brand-text span { color: #A8A8B0; font-size: 10.5px; font-weight: 400; }
 .gear {
     margin-inline-start: auto; background: #262626; color: #fff; border: 1px solid #333;
-    width: 40px; height: 40px; border-radius: 12px; font-size: 17px; line-height: 1;
+    width: 36px; height: 36px; border-radius: 12px; font-size: 16px; line-height: 1;
     cursor: pointer; display: flex; align-items: center; justify-content: center;
     transition: background .15s ease, transform .12s ease;
 }
@@ -97,12 +86,6 @@ body {
 .saved::before { content: ''; width: 6px; height: 6px; border-radius: 50%; background: var(--ink-2); flex: 0 0 auto; }
 .saved.is-wait { color: var(--red-deep); background: var(--red-tint); }
 .saved.is-wait::before { background: var(--red); }
-.offbar {
-    margin: 8px -12px 0; padding: 7px 14px; background: #F0F0F2; color: #43434B;
-    font-size: 11.5px; font-weight: 600; text-align: center;
-    border-bottom: 1px solid var(--grey-3); display: flex; align-items: center; justify-content: center; gap: 6px;
-}
-.offbar::before { content: ''; width: 7px; height: 7px; border-radius: 50%; background: #B9B9C0; }
 
 /* ---------- التابات ---------- */
 .tabs {
@@ -142,8 +125,7 @@ body {
 main.screen > .hint { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; margin: 0 0 12px; box-shadow: var(--sh-card); }
 .empty { font-size: 12.5px; color: var(--muted); margin: 0; padding: 26px 10px; text-align: center; line-height: 1.7; }
 .ok-text { color: var(--ink); font-weight: 700; }
-.link { font-size: 12px; color: var(--red); font-weight: 700; cursor: pointer; text-decoration: none;
-    display: inline-flex; align-items: center; min-height: 40px; padding: 0 8px; margin: -10px -8px; }
+.link { font-size: 12px; color: var(--red); font-weight: 700; cursor: pointer; text-decoration: none; }
 
 /* ---------- حقائق ومربعات ---------- */
 .facts { display: flex; flex-direction: column; }
@@ -204,8 +186,8 @@ main.screen > .hint { background: #fff; border: 1px solid var(--line); border-ra
 .btn.primary:active { background: #000; }
 .btn.ghost { background: #fff; color: #3C3C42; border-color: var(--grey-3); }
 .btn.ghost:active { background: var(--grey-1); }
-.btn.sm { min-height: 40px; padding: 0 13px; font-size: 12.5px; border-radius: 10px; }
-.btn.xs { min-height: 36px; padding: 0 11px; font-size: 12px; border-radius: 9px; }
+.btn.sm { min-height: 36px; padding: 0 12px; font-size: 12px; border-radius: 10px; }
+.btn.xs { min-height: 32px; padding: 0 10px; font-size: 11.5px; border-radius: 9px; }
 .btn.big { width: 100%; min-height: 52px; font-size: 15px; background: var(--ink); color: #fff; font-weight: 700; }
 .btn.danger { background: var(--red); color: #fff; border-color: var(--red); font-weight: 700; }
 .btn[disabled] { opacity: .45; }
@@ -218,8 +200,7 @@ main.screen > .hint { background: #fff; border: 1px solid var(--line); border-ra
 .field > span > span[dir="ltr"] { color: #43434B; font-weight: 700; }
 .field > span > .mini { margin-inline-start: 0; font-size: 11px; color: var(--muted); font-weight: 500; }
 .field input, .field select, .field textarea {
-    font: inherit; font-size: 16px; min-height: 44px; padding: 10px 12px;
-    scroll-margin-block: 96px;   /* الكيبورد ما يغطّيش الخانة اللي بتتكتب */
+    font: inherit; font-size: 13.5px; min-height: 44px; padding: 10px 12px;
     border: 1px solid var(--grey-3); border-radius: var(--r-btn); background: #fff; color: var(--ink); width: 100%;
     transition: border-color .15s ease, box-shadow .15s ease;
 }
@@ -285,13 +266,13 @@ main.screen > .hint { background: #fff; border: 1px solid var(--line); border-ra
 table.reg { border-collapse: collapse; width: max-content; min-width: 100%; }
 table.reg th { font-size: 10.5px; color: var(--muted); font-weight: 700; text-align: start; padding: 6px 6px; border-bottom: 1px solid var(--grey-3); white-space: nowrap; }
 table.reg td { padding: 3px 4px; border-bottom: 1px solid #F5F5F7; }
-table.reg input { font: inherit; font-size: 16px; padding: 7px 8px; border: 1px solid transparent; border-radius: 9px; min-width: 110px; background: #F7F7F8; transition: border-color .15s ease, background .15s ease; }
+table.reg input { font: inherit; font-size: 12px; padding: 8px; border: 1px solid transparent; border-radius: 9px; min-width: 110px; background: #F7F7F8; transition: border-color .15s ease, background .15s ease; }
 table.reg input:focus { border-color: var(--ink); background: #fff; outline: none; }
 
 .warnbar { background: var(--red-tint); color: #7C0A1E; border: 1px solid #F3D2D8; border-radius: 12px; padding: 11px 12px; font-size: 11.5px; line-height: 1.7; margin-bottom: 12px; font-weight: 600; }
 
 .foot { font-size: 10.5px; color: var(--muted-2); text-align: center; padding: 14px 6px 18px; line-height: 1.8; }
-.foot a { color: var(--muted); display: inline-block; padding: 8px 6px; margin: -8px -6px; }
+.foot a { color: var(--muted); }
 
 /* ---------- عناوين النماذج ---------- */
 .form-title-en { display: block; text-align: right; font-size: 12.5px; font-weight: 700; color: var(--ink); letter-spacing: .1px; }
@@ -332,14 +313,14 @@ h2.form-title-en { font-size: 15px; }
 .ppe-inline { display: flex; align-items: center; gap: 6px; font-size: 11px; color: var(--muted); flex: 1; }
 .ppe-inline input { flex: 1; min-width: 0; }
 .ppe-f { display: block; font-size: 11px; color: var(--muted); margin-bottom: 9px; }
-.ppe-f input, .ppe-f textarea { display: block; width: 100%; margin-top: 4px; font: inherit; font-size: 16px; padding: 10px 11px; border: 1px solid var(--grey-3); border-radius: 10px; background: #FCFCFD; color: var(--ink); }
+.ppe-f input, .ppe-f textarea { display: block; width: 100%; margin-top: 4px; font: inherit; font-size: 13px; padding: 10px 11px; border: 1px solid var(--grey-3); border-radius: 10px; background: #FCFCFD; color: var(--ink); }
 .ppe-f textarea { resize: vertical; line-height: 1.5; }
 .ppe-two { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
 .ppe-hint { font-size: 10.5px; color: var(--muted-2); }
 .ppe-sig { display: flex; flex-direction: column; gap: 3px; font-size: 11px; color: var(--muted); padding: 9px 10px; margin-bottom: 8px; border: 1px dashed var(--grey-3); border-radius: 10px; background: #FAFAFB; }
 .ppe-sig span { font-size: 10.5px; color: var(--muted-2); }
 .ppe-row .btn.sm { width: 100%; margin-top: 2px; }
-.ppe-f select { display: block; width: 100%; margin-top: 4px; font: inherit; font-size: 16px; padding: 10px 11px; border: 1px solid var(--grey-3); border-radius: 10px; background: #FCFCFD; color: var(--ink); }
+.ppe-f select { display: block; width: 100%; margin-top: 4px; font: inherit; font-size: 13px; padding: 10px 11px; border: 1px solid var(--grey-3); border-radius: 10px; background: #FCFCFD; color: var(--ink); }
 
 /* ---------- مكتبة التوعية ---------- */
 .poster-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
@@ -412,7 +393,7 @@ h2.form-title-en { font-size: 15px; }
 .link.danger { color: var(--red); }
 .card > textarea {
     width: 100%; border: 1.5px solid var(--grey-3); border-radius: 12px; padding: 10px 12px;
-    font: inherit; font-size: 16px; line-height: 1.6; background: #fff; color: var(--ink); resize: vertical; scroll-margin-block: 96px;
+    font: inherit; font-size: 13px; line-height: 1.6; background: #fff; color: var(--ink); resize: vertical;
 }
 .rep-photos { display: grid; grid-template-columns: repeat(auto-fill, minmax(84px, 1fr)); gap: 8px; margin-top: 10px; }
 .rep-thumb { position: relative; aspect-ratio: 4 / 3; border-radius: 10px; overflow: hidden; border: 1px solid var(--grey-2); background: var(--grey-1); }
@@ -435,7 +416,7 @@ h2.form-title-en { font-size: 15px; }
 .btn.ai:disabled { opacity: .55; }
 
 /* بحث سريع في الملاحظات */
-.search { width: 100%; box-sizing: border-box; padding: 11px 13px; border: 1px solid var(--line, #E3E1DE); border-radius: 10px; background: #fff; font: inherit; font-size: 16px; scroll-margin-block: 96px; margin: 6px 0 10px; }
+.search { width: 100%; box-sizing: border-box; padding: 11px 13px; border: 1px solid var(--line, #E3E1DE); border-radius: 10px; background: #fff; font: inherit; font-size: 15px; margin: 6px 0 10px; }
 .search:focus { outline: 2px solid #C2282A33; border-color: #C2282A; }
-.pick { width: 100%; box-sizing: border-box; padding: 11px 13px; border: 1px solid var(--line, #E3E1DE); border-radius: 10px; background: #fff; font: inherit; font-size: 16px; margin: 0 0 10px; }
+.pick { width: 100%; box-sizing: border-box; padding: 11px 13px; border: 1px solid var(--line, #E3E1DE); border-radius: 10px; background: #fff; font: inherit; font-size: 15px; margin: 0 0 10px; }
 .pick:focus { outline: 2px solid #C2282A33; border-color: #C2282A; }
