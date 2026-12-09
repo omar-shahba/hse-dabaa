@@ -522,3 +522,12 @@ h2.form-title-en { font-size: 15px; }
 .ready-body { display: flex; flex-direction: column; gap: 5px; min-width: 0; }
 .ready-body .quick { display: flex; gap: 6px; flex-wrap: wrap; }
 .ready-body .btn { text-decoration: none; }
+
+/* صورة الموضوع: مصغّرة في القايمة + معاينة في شيت الإضافة */
+.rowflex { display: flex; align-items: center; gap: 10px; width: 100%; }
+.rowtext { display: flex; flex-direction: column; gap: 2px; min-width: 0; flex: 1; text-align: right; }
+.row-thumb { width: 42px; height: 56px; object-fit: cover; border-radius: 8px; border: 1px solid var(--grey-3); background: var(--grey-1); flex: 0 0 auto; }
+.pick-thumb { width: 88px; height: 116px; object-fit: cover; border-radius: 10px; border: 1px solid var(--grey-3); margin: 0 0 12px; display: block; }
+.filepick { position: relative; display: inline-block; }
+.filepick input { position: absolute; width: 1px; height: 1px; opacity: 0; pointer-events: none; }
+.filepick .btn { display: inline-block; }
