@@ -1,0 +1,13 @@
+{
+ "lectures": [
+  {
+   "slug": "food-safety",
+   "topic": "سلامة الغذاء والكاترنج",
+   "title": "محاضرة توعية عن سلامة الغذاء والنظافة",
+   "pdf": "lectures/food-safety.pdf",
+   "pptx": "lectures/food-safety.pptx",
+   "png": "lectures/food-safety.png",
+   "updated": "2026-12-09"
+  }
+ ]
+}
