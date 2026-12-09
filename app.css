@@ -414,3 +414,7 @@ h2.form-title-en { font-size: 15px; }
 /* زرار الذكاء الاصطناعي: واضح إنه شغال، مش شبه الزرار المقفول */
 .btn.ai { color: #C2282A; border-color: #C2282A; background: #fff; }
 .btn.ai:disabled { opacity: .55; }
+
+/* بحث سريع في الملاحظات */
+.search { width: 100%; box-sizing: border-box; padding: 11px 13px; border: 1px solid var(--line, #E3E1DE); border-radius: 10px; background: #fff; font: inherit; font-size: 15px; margin: 6px 0 10px; }
+.search:focus { outline: 2px solid #C2282A33; border-color: #C2282A; }

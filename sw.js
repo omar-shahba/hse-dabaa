@@ -1,5 +1,5 @@
-const CACHE = 'hse-dabaa-v29';
-const CORE = ['./', 'index.html', 'app.js?v=17', 'app.css?v=17', 'manifest.webmanifest',
+const CACHE = 'hse-dabaa-v30';
+const CORE = ['./', 'index.html', 'manifest.webmanifest',
   'assets/obs-logo.jpg', 'icons/icon-180.png', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png',
   'file-37c258e0.docx', 'file-070c81b7.docx', 'file-b607335a.docx',
   'file-e5a93fe2.docx', 'file-4c4ac195.docx', 'file-6cad8f59.docx',
