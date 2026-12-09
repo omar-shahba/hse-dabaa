@@ -410,3 +410,7 @@ h2.form-title-en { font-size: 15px; }
 .rep-sheet-view { overflow: hidden; border-radius: 12px; background: #fff; box-shadow: 0 16px 44px -24px rgba(0, 0, 0, .55); }
 .rep-sheet-scale { transform-origin: top right; }
 .pdf-stage { position: fixed; top: 0; left: 1200px; width: 794px; background: #fff; pointer-events: none; }
+
+/* زرار الذكاء الاصطناعي: واضح إنه شغال، مش شبه الزرار المقفول */
+.btn.ai { color: #C2282A; border-color: #C2282A; background: #fff; }
+.btn.ai:disabled { opacity: .55; }
