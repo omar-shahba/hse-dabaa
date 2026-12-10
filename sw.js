@@ -1,10 +1,10 @@
-const CACHE = 'hse-dabaa-v46';
+const CACHE = 'hse-dabaa-v47';
 const CORE = ['./', 'index.html', 'manifest.webmanifest',
   'assets/logo-dark-PBSMFZYN.png', 'assets/logo-mark-VENZY6O4.png', 'assets/logo-watanya-color-CMAUDPGE.png', 'assets/logo-watanya-color-OSLFVBBP.png', 'assets/logo-white-2LZDOJWB.png', 'assets/logo-word-PJDNB6HT.png', 'assets/obs-logo.jpg', 'icons/icon-180.png', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png',
   'file-37c258e0.docx', 'file-070c81b7.docx', 'file-b607335a.docx',
   'file-e5a93fe2.docx', 'file-4c4ac195.docx', 'file-6cad8f59.docx',
   'file-c13e3d97.docx', 'file-f8150df9.docx', 'file-ba7fbfce.docx',
-  'file-47214759.docx', 'file-335c3fe7.docx', 'file-6bbc30c2.docx', 'file-ppe.docx', 'assets/obs-template.xlsx'];
+  'file-47214759.docx', 'file-335c3fe7.docx', 'file-6bbc30c2.docx', 'file-ppe.docx'];
 
 const OK = (res) => !!res && res.ok && res.type !== 'opaque';
 self.addEventListener('install', (e) => {
