@@ -559,3 +559,5 @@ h2.form-title-en { font-size: 15px; }
 .cal-del { border: none; background: transparent; font-size: 14px; opacity: .4; padding: 2px 4px; }
 .cal-preview, .cal-add { margin-top: 10px; padding: 10px; border-radius: 12px; background: #f6f6f6; display: flex; flex-direction: column; gap: 8px; }
 .btn.big { width: 100%; padding: 14px; font-size: 16px; }
+.act-photo { width: 100%; border-radius: 12px; margin: 8px 0; display: block; }
+.act-photo-row { display: flex; flex-direction: column; gap: 4px; align-items: flex-start; margin-bottom: 8px; }
