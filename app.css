@@ -531,3 +531,31 @@ h2.form-title-en { font-size: 15px; }
 .filepick { position: relative; display: inline-block; }
 .filepick input { position: absolute; width: 1px; height: 1px; opacity: 0; pointer-events: none; }
 .filepick .btn { display: inline-block; }
+
+/* ---------- التقويم ---------- */
+.cal-grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; margin: 8px 0 4px; }
+.cal-h { text-align: center; font-size: 11px; opacity: .55; padding: 4px 0; }
+.cal-c { position: relative; aspect-ratio: 1 / 1; border: 1px solid #e6e6e6; border-radius: 10px; background: #fff; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; font: inherit; color: inherit; }
+.cal-c.empty { border: none; background: transparent; }
+.cal-c.today { border-color: #1F1F1F; border-width: 2px; }
+.cal-c.sel { background: #1F1F1F; color: #fff; border-color: #1F1F1F; }
+.cal-c.sel .dot { box-shadow: 0 0 0 1px #fff; }
+.cal-d { font-size: 13px; font-weight: 600; }
+.cal-dots { display: flex; gap: 2px; height: 6px; }
+.dot { width: 5px; height: 5px; border-radius: 50%; display: block; }
+.dot.insp { background: #C8102E; }
+.dot.tbt { background: #1F1F1F; }
+.cal-nav { display: flex; gap: 6px; }
+.cal-day-h { margin: 10px 0 4px; font-size: 14px; }
+.cal-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.cal-row { display: flex; gap: 10px; align-items: flex-start; padding: 10px; border-radius: 12px; background: #fafafa; border-right: 3px solid #1F1F1F; }
+.cal-row.tbt { border-right-color: #C8102E; }
+.cal-time { font-size: 12px; font-weight: 700; min-width: 58px; opacity: .75; }
+.cal-body { display: flex; flex-direction: column; gap: 3px; flex: 1; }
+.cal-body b { font-size: 14px; font-weight: 600; }
+.cal-meta { font-size: 12px; opacity: .65; display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
+.cal-badge { font-size: 10px; padding: 1px 6px; border-radius: 20px; background: #1F1F1F; color: #fff; }
+.cal-badge.tbt { background: #C8102E; }
+.cal-del { border: none; background: transparent; font-size: 14px; opacity: .4; padding: 2px 4px; }
+.cal-preview, .cal-add { margin-top: 10px; padding: 10px; border-radius: 12px; background: #f6f6f6; display: flex; flex-direction: column; gap: 8px; }
+.btn.big { width: 100%; padding: 14px; font-size: 16px; }
