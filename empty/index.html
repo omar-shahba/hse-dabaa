@@ -22,7 +22,8 @@
 <meta name="apple-mobile-web-app-title" content="سلامة الموقع" />
 <meta name="application-name" content="سلامة الموقع" />
 
-<link rel="stylesheet" href="app.css?v=59" />
+
+<link rel="stylesheet" href="app.css?v=60" />
 <style>
   html, body { margin: 0; background: #F6F6F7; -webkit-text-size-adjust: 100%; }
   body { padding-top: env(safe-area-inset-top); padding-bottom: env(safe-area-inset-bottom); padding-left: env(safe-area-inset-left); padding-right: env(safe-area-inset-right); }
@@ -47,7 +48,7 @@
     function load(bust) {
       var s = document.createElement('script');
       s.type = 'module';
-      s.src = 'app.js?v=59' + (bust ? '&r=' + bust : '');
+      s.src = 'app.js?v=60' + (bust ? '&r=' + bust : '');
       s.onload = function () { loaded = true; if (booted()) stop(); };
       s.onerror = next;
       document.body.appendChild(s);
